@@ -1,6 +1,10 @@
 # PSG-JEPA
 
-Official code for **"Is Forward Prediction Enough? Physical State Grounding for JEPA World
+[![AAAI 2027](https://img.shields.io/badge/AAAI-2027-blue.svg)](https://arxiv.org/abs/2608.06799)
+[![Paper](https://img.shields.io/badge/Paper-arXiv%3A2608.06799-b31b1b.svg)](https://arxiv.org/abs/2608.06799)
+[![Project Page](https://img.shields.io/badge/Project-Page-1f6feb.svg)](https://haodong-yan.github.io/psg-jepa-project-page/)
+
+**[AAAI 2027]** Official code for **"Is Forward Prediction Enough? Physical State Grounding for JEPA World
 Models"** ([arXiv:2608.06799](https://arxiv.org/abs/2608.06799)).
 
 PSG-JEPA keeps LeWM's JEPA world model (forward prediction + SIGReg anti-collapse) and adds a
